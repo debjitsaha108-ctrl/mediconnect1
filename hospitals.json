@@ -1,0 +1,213 @@
+[
+  {
+    "id": "ahm-001",
+    "name": "MediConnect Demo Multispeciality Centre",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pincode": "380015",
+    "address": "Prahlad Nagar, Ahmedabad, Gujarat",
+    "lat": 23.0125,
+    "lng": 72.51,
+    "rating": 4.6,
+    "reviews": 128,
+    "type": "Hospital",
+    "specialties": [
+      "Cardiology",
+      "Orthopaedics",
+      "General Medicine",
+      "Paediatrics"
+    ],
+    "services": [
+      "doctor",
+      "hospital",
+      "diagnostics",
+      "ambulance"
+    ],
+    "phone": "+91 79000 00001",
+    "verified": false,
+    "demo": true,
+    "hours": "Open 24 hours"
+  },
+  {
+    "id": "ahm-002",
+    "name": "Riverfront Demo Health Clinic",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pincode": "380009",
+    "address": "Usmanpura, Ahmedabad, Gujarat",
+    "lat": 23.042,
+    "lng": 72.564,
+    "rating": 4.4,
+    "reviews": 86,
+    "type": "Clinic",
+    "specialties": [
+      "Dermatology",
+      "General Medicine",
+      "ENT"
+    ],
+    "services": [
+      "doctor",
+      "diagnostics"
+    ],
+    "phone": "+91 79000 00002",
+    "verified": false,
+    "demo": true,
+    "hours": "9:00 AM \u2013 8:00 PM"
+  },
+  {
+    "id": "ahm-003",
+    "name": "West Ahmedabad Demo Diagnostic Hub",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pincode": "380054",
+    "address": "Thaltej, Ahmedabad, Gujarat",
+    "lat": 23.0505,
+    "lng": 72.517,
+    "rating": 4.5,
+    "reviews": 64,
+    "type": "Diagnostic Centre",
+    "specialties": [
+      "Pathology",
+      "Radiology"
+    ],
+    "services": [
+      "diagnostics",
+      "homecare"
+    ],
+    "phone": "+91 79000 00003",
+    "verified": false,
+    "demo": true,
+    "hours": "7:00 AM \u2013 9:00 PM"
+  },
+  {
+    "id": "ahm-004",
+    "name": "Eastside Demo Medical Centre",
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "pincode": "380016",
+    "address": "Maninagar, Ahmedabad, Gujarat",
+    "lat": 22.996,
+    "lng": 72.604,
+    "rating": 4.2,
+    "reviews": 52,
+    "type": "Hospital",
+    "specialties": [
+      "General Medicine",
+      "Gynaecology",
+      "Orthopaedics"
+    ],
+    "services": [
+      "doctor",
+      "hospital",
+      "ambulance"
+    ],
+    "phone": "+91 79000 00004",
+    "verified": false,
+    "demo": true,
+    "hours": "Open 24 hours"
+  },
+  {
+    "id": "amd-001",
+    "name": "Demo Care Hospital \u2013 Gandhinagar",
+    "city": "Gandhinagar",
+    "state": "Gujarat",
+    "pincode": "382010",
+    "address": "Sector 11, Gandhinagar, Gujarat",
+    "lat": 23.22,
+    "lng": 72.65,
+    "rating": 4.3,
+    "reviews": 41,
+    "type": "Hospital",
+    "specialties": [
+      "General Medicine",
+      "Cardiology"
+    ],
+    "services": [
+      "doctor",
+      "hospital",
+      "diagnostics"
+    ],
+    "phone": "+91 79000 00005",
+    "verified": false,
+    "demo": true,
+    "hours": "Open 24 hours"
+  },
+  {
+    "id": "mum-001",
+    "name": "Demo City Health Centre \u2013 Mumbai",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "pincode": "400001",
+    "address": "Fort, Mumbai, Maharashtra",
+    "lat": 18.932,
+    "lng": 72.835,
+    "rating": 4.1,
+    "reviews": 37,
+    "type": "Clinic",
+    "specialties": [
+      "General Medicine",
+      "Dermatology"
+    ],
+    "services": [
+      "doctor",
+      "diagnostics"
+    ],
+    "phone": "+91 79000 00006",
+    "verified": false,
+    "demo": true,
+    "hours": "9:00 AM \u2013 7:00 PM"
+  },
+  {
+    "id": "del-001",
+    "name": "Demo National Medical Centre \u2013 Delhi",
+    "city": "New Delhi",
+    "state": "Delhi",
+    "pincode": "110001",
+    "address": "Connaught Place, New Delhi",
+    "lat": 28.6315,
+    "lng": 77.2167,
+    "rating": 4.2,
+    "reviews": 49,
+    "type": "Hospital",
+    "specialties": [
+      "General Medicine",
+      "Paediatrics",
+      "Orthopaedics"
+    ],
+    "services": [
+      "doctor",
+      "hospital",
+      "ambulance"
+    ],
+    "phone": "+91 79000 00007",
+    "verified": false,
+    "demo": true,
+    "hours": "Open 24 hours"
+  },
+  {
+    "id": "blr-001",
+    "name": "Demo Bengaluru Health Clinic",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "pincode": "560001",
+    "address": "Vasanth Nagar, Bengaluru",
+    "lat": 12.988,
+    "lng": 77.592,
+    "rating": 4.3,
+    "reviews": 33,
+    "type": "Clinic",
+    "specialties": [
+      "General Medicine",
+      "ENT"
+    ],
+    "services": [
+      "doctor",
+      "diagnostics",
+      "homecare"
+    ],
+    "phone": "+91 79000 00008",
+    "verified": false,
+    "demo": true,
+    "hours": "8:00 AM \u2013 8:00 PM"
+  }
+]

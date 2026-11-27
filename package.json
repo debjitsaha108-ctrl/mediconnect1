@@ -1,0 +1,9 @@
+{
+  "name": "mediconnect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MediConnect healthcare discovery and booking MVP",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

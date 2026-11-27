@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#087e8b"><title>MediConnect | Healthcare, closer to you</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="#"><span class="brand-mark">✚</span><span>Medi<span>Connect</span><small>HEALTHCARE, CLOSER TO YOU</small></span></a>
+ <nav><a href="#services">Services</a><a href="#providers">Find care</a><a href="#how">How it works</a></nav>
+ <button class="outline-btn" id="myBookings">My bookings</button>
+</header>
+<main>
+<section class="hero">
+ <div class="hero-copy">
+  <div class="eyebrow"><span class="pulse"></span> YOUR HEALTH, ONE CONNECTION</div>
+  <h1>Better care starts<br> <em>closer to you.</em></h1>
+  <p>Discover trusted healthcare providers, compare nearby options and book the care you need — all in one place.</p>
+  <div class="search-panel">
+   <div class="location-line"><span>⌖</span><div><small>YOUR LOCATION</small><strong id="locationLabel">Ahmedabad, Gujarat</strong></div><button id="locateBtn" class="locate">Use my location</button></div>
+   <div class="search-line"><span>⌕</span><input id="searchInput" placeholder="Doctor, hospital, specialty or area"><button id="searchBtn" class="primary-btn">Search care <span>→</span></button></div>
+  </div>
+  <div class="hero-note"><span>✓</span> Browse providers by distance, specialty and service</div>
+ </div>
+ <div class="hero-art">
+  <div class="art-circle"></div><div class="art-card card-top"><span class="art-icon">✚</span><div><b>Care that connects</b><small>Multiple services, one place</small></div></div>
+  <div class="doctor-illustration"><div class="doctor-hair"></div><div class="doctor-face"><i></i><i></i><b></b></div><div class="doctor-neck"></div><div class="doctor-coat"><span>✚</span></div><div class="stethoscope"></div></div>
+  <div class="art-card card-bottom"><span class="rating-star">★</span><div><b>Find care nearby</b><small>Location-aware discovery</small></div></div>
+  <div class="floating-plus plus-one">+</div><div class="floating-plus plus-two">+</div>
+ </div>
+</section>
+<div class="trust-strip"><div><b>6</b><span>Healthcare services</span></div><i></i><div><b>Location-aware</b><span>Nearby provider discovery</span></div><i></i><div><b>One platform</b><span>From search to booking</span></div></div>
+<section class="section" id="services">
+ <div class="section-heading"><div><div class="eyebrow">CARE FOR EVERY NEED</div><h2>Explore our services</h2><p>Find the right care, without the extra steps.</p></div><a href="#providers" class="text-link">Explore providers ↗</a></div>
+ <div class="service-grid" id="serviceGrid"></div>
+</section>
+<section class="provider-section" id="providers">
+ <div class="section-heading"><div><div class="eyebrow">CARE AROUND YOU</div><h2>Healthcare providers</h2><p id="providerSub">Explore sample providers in Ahmedabad. Use your location to sort by distance.</p></div><span class="results-pill" id="resultCount">Loading…</span></div>
+ <div class="filters"><div class="filter-search">⌕ <input id="providerSearch" placeholder="Search providers or specialties"></div><select id="serviceFilter"><option value="">All services</option><option value="doctor">Doctor appointments</option><option value="hospital">Hospitals</option><option value="diagnostics">Diagnostics</option><option value="pharmacy">Pharmacy</option><option value="ambulance">Ambulance</option><option value="homecare">Home healthcare</option></select><select id="radiusFilter"><option value="10">Within 10 km</option><option value="25">Within 25 km</option><option value="50" selected>Within 50 km</option><option value="100">Within 100 km</option></select></div>
+ <div class="provider-grid" id="providerGrid"><div class="loading">Finding healthcare providers…</div></div>
+ <div class="disclaimer">Demo directory: provider entries shown here are illustrative sample records, not verified hospital listings. Confirm provider details directly before seeking care.</div>
+</section>
+<section class="how-section" id="how">
+ <div class="section-heading centered"><div><div class="eyebrow">SIMPLE BY DESIGN</div><h2>Care in three easy steps</h2><p>A clearer way to find and request healthcare services.</p></div></div>
+ <div class="steps"><article><span>01</span><div class="step-icon">⌖</div><h3>Set your location</h3><p>Use GPS or search by city or PIN code to discover nearby care.</p></article><article><span>02</span><div class="step-icon">⌕</div><h3>Find your provider</h3><p>Explore providers and services that match your needs.</p></article><article><span>03</span><div class="step-icon">✓</div><h3>Send a booking request</h3><p>Choose a date and time and receive a booking reference.</p></article></div>
+</section>
+<section class="cta"><div><div class="eyebrow">YOUR HEALTH MATTERS</div><h2>Make your next care decision<br>with more confidence.</h2><p>Discover available healthcare options in your area.</p></div><a href="#providers" class="white-btn">Find care near me →</a></section>
+</main>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">✚</span><span>Medi<span>Connect</span><small>HEALTHCARE, CLOSER TO YOU</small></span></a><p>© 2026 MediConnect. Demo platform for healthcare discovery and booking.</p><div><a href="#services">Services</a><a href="#providers">Find care</a></div></footer>
+<div class="modal-backdrop" id="bookingModal"><div class="modal"><button class="modal-close" data-close>×</button><div class="eyebrow">BOOK A SERVICE</div><h2 id="modalTitle">Request an appointment</h2><p class="modal-provider" id="modalProvider"></p><form id="bookingForm">
+ <input type="hidden" id="providerId"><input type="hidden" id="serviceType">
+ <label>Your full name<input id="patientName" required placeholder="Enter your name"></label>
+ <label>Mobile number<input id="phone" required inputmode="numeric" maxlength="10" placeholder="10-digit mobile number"></label>
+ <div class="form-row"><label>Date<input id="date" type="date" required></label><label>Preferred time<select id="time" required><option value="">Choose time</option><option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option><option>05:00 PM</option><option>06:00 PM</option></select></label></div>
+ <label>Additional details <small>(optional)</small><textarea id="notes" rows="3" placeholder="Share any relevant booking details"></textarea></label>
+ <div class="form-warning">This sends a booking request only. It is not a confirmed appointment or emergency service.</div>
+ <button class="primary-btn full-btn" type="submit">Submit booking request →</button><div id="formMessage" class="form-message"></div>
+ </form></div></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body></html>
